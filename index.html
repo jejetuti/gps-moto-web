@@ -1,0 +1,12 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>GPS Moto</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"><meta name="robots" content="noindex">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="GPS Moto"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="icon.png"><link rel="icon" href="icon.png"><link rel="manifest" href="manifest.json">
+<style>*{scrollbar-width:none;-webkit-tap-highlight-color:transparent}*::-webkit-scrollbar{display:none}
+html,body{margin:0;height:100%;overflow:hidden;overscroll-behavior:none;background:#EDF2F4;font-family:-apple-system,BlinkMacSystemFont,sans-serif;-webkit-text-size-adjust:100%}
+#root{position:fixed;inset:0;display:flex;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}#root input,#root textarea{-webkit-user-select:text;user-select:text}</style>
+</head><body><div id="root"></div>
+<script>
+// iPhone : la voix ne marche qu'après un premier appui sur l'écran
+addEventListener('pointerup',function f(){removeEventListener('pointerup',f,true);try{var u=new SpeechSynthesisUtterance(' ');u.volume=0;speechSynthesis.speak(u)}catch(e){}},true)
+</script><script src="app.js?my5r4nhh"></script></body></html>
